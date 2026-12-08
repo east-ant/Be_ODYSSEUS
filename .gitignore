@@ -1,0 +1,62 @@
+# OS and personal editor settings
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+.vs/
+*.iml
+*.swp
+*.swo
+# Local environment and signing credentials
+.env
+.env.*
+!.env.example
+local.properties
+keystore.properties
+key.properties
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+# Unity generated directories (including nested projects)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+ExportedObj/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.log
+*.tmp
+sysinfo.txt
+mono_crash.*
+# Android and Gradle generated data
+.gradle/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+captures/
+*.apk
+*.aab
+*.ap_
+*.hprof
+# Local automation state
+.codex/
+.agents/
